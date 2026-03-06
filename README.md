@@ -12,8 +12,9 @@
 
 #### Published Projects:
 - 🖼️ [[**BarchPix**]](https://apps.microsoft.com/detail/9pn3587pjnvk?hl=en_EN&gl=EN) – Fast desktop tool for image conversion, batch renaming, and texture map creation.
-- 🤖 [[**Arbitrage Alert Bot**]](https://github.com/IMaresaLI/arbitrage-alert-bot) – Detects and alerts users to arbitrage opportunities in cryptocurrency markets.
-
+- 🤖 [[**Arbitrage Alert Bot**]](https://github.com/bolgac/arbitrage-alert-bot) – Detects and alerts users to arbitrage opportunities in cryptocurrency markets.
+- 🤖 [[**UAForge**]](https://github.com/bolgac/UAForge) – A powerful Python library and CLI tool for generating realistic, random user agent strings for Chrome, Firefox, and Opera browsers across multiple platforms.
+  
 #### Projects I'm Working On:
 - 🔒 **File Encryption and Hiding Application:** A desktop app for securely storing sensitive data. It uses advanced encryption algorithms, password-protects files, and hides selected files to prevent unauthorized access.
 - 🌐 **Network Security Application:** Automatically detects devices on your network, monitors traffic, scans ports, and keeps detailed logs.
