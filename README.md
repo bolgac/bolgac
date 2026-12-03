@@ -1,33 +1,73 @@
-### Hi, I'm Batuhan!
+<h1 align="center">Hi 👋, I'm Batuhan (ByteArch)</h1>
+<p align="center">
+  <strong>Python & C# Developer · Open Data Pipelines · Developer Tools · Game Modding</strong>
+</p>
 
-## About Me
-
-I design and develop **automated trading systems**, including crypto futures trading bots and arbitrage bots. I also create **game modes** such as **LordPlunder**, build **cybersecurity solutions** such as file and folder encryption/hiding libraries, and develop modular utility programs such as **BarchPix**.
-
-I maintain a growing collection of open-source projects, including **ai-llm-pricing-tracker**, and I welcome community feedback, contributions, and collaboration across all of them. If you find my work useful, you can support the ongoing development of **all my open-source projects** through **GitHub Sponsors** or **Buy Me a Coffee** — your support helps me maintain existing repositories, improve documentation, and build new tools.
-
----
-
-**My Projects:**
-
-#### Published Projects:
-- [[**BarchPix**]](https://apps.microsoft.com/detail/9pn3587pjnvk?hl=en_EN&gl=EN) – Fast desktop tool for image conversion, batch renaming, and texture map creation.
-- [[**Arbitrage Alert Bot**]](https://github.com/bolgac/arbitrage-alert-bot) – Detects and alerts users to arbitrage opportunities in cryptocurrency markets.
-- [[**UAForge**]](https://github.com/bolgac/UAForge) – A powerful Python library and CLI tool for generating realistic, random user agent strings for Chrome, Firefox, and Opera browsers across multiple platforms.
-- [[**AI LLM Pricing Tracker**]](https://github.com/bolgac/ai-llm-pricing-tracker) – The single, always-fresh source of truth for LLM pricing.
-  
-#### Projects I'm Working On:
-- **File Encryption and Hiding Application:** A desktop app for securely storing sensitive data. It uses advanced encryption algorithms, password-protects files, and hides selected files to prevent unauthorized access.
-- **Network Security Application:** Automatically detects devices on your network, monitors traffic, scans ports, and keeps detailed logs.
-- **USB Security Application:** Prevents unauthorized file copying via USB and maintains security logs.
+<p align="center">
+  <a href="https://github.com/sponsors/bolgac">
+    <img alt="Sponsor on GitHub" src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=github">
+  </a>
+  <a href="https://pypi.org/project/UAForge/">
+    <img alt="PyPI - UAForge" src="https://img.shields.io/pypi/v/UAForge?style=for-the-badge&logo=pypi&label=UAForge">
+  </a>
+  <a href="https://github.com/bolgac?tab=repositories">
+    <img alt="Repositories" src="https://img.shields.io/badge/Open_Source-Projects-blue?style=for-the-badge&logo=github">
+  </a>
+</p>
 
 ---
 
-📫 **Contact Me:**
-- **LinkedIn**: [[batuhan-olgac]](https://www.linkedin.com/in/batuhan-olgac-2b921154/)
-- - **Email**: `batuhanolgacc@gmail.com`
-- **Instagram**: [bytearchsoft](https://www.instagram.com/bytearchsoft/) | [batuhanolgacc](https://www.instagram.com/batuhanolgacc/)
+### 🚀 About Me
+
+I build **self-contained, low-dependency tools** and **automated open-source data archives** using Python and C#. My focus is on turning noisy, fragmented web and API sources into clean, reliable datasets and practical utilities for developers.
+
+- 🔭 Currently maintaining daily automated data pipelines and building new open-source developer utilities.
+- 🐍 Publishing lightweight Python packages on PyPI and standalone CLI tools.
+- 🛡️ Developing desktop utilities and modding *Mount & Blade II: Bannerlord* in C#.
+- 💖 Support my open-source work via **[GitHub Sponsors](https://github.com/sponsors/bolgac)**.
 
 ---
 
-⭐ **Support my projects by leaving a star!** 🚀
+### 📦 Open-Source Projects (Live)
+
+| Project | Stack | Description | Links |
+| :--- | :--- | :--- | :--- |
+| **[ai-llm-pricing-tracker](https://github.com/bolgac/ai-llm-pricing-tracker)** | `Python` `JSON/CSV` | Daily automated LLM API pricing dataset (OpenAI, Anthropic, Google, Mistral, DeepSeek, xAI) with a zero-dependency live scraper. | [Repo](https://github.com/bolgac/ai-llm-pricing-tracker) |
+| **[UAForge](https://pypi.org/project/UAForge/)** | `Python` `PyPI` | Lightweight, realistic User-Agent generator and browser header utility for Python scrapers and HTTP clients. | [PyPI](https://pypi.org/project/UAForge/) |
+| **[arbitrage-alert-bot](https://github.com/bolgac/arbitrage-alert-bot)** | `Python` | Real-time cryptocurrency price spread and arbitrage monitoring alert tool. | [Repo](https://github.com/bolgac/arbitrage-alert-bot) |
+
+---
+
+### 🛠️ Upcoming Open-Source & In-Development Projects
+
+| Project | Category | Status | Description |
+| :--- | :--- | :--- | :--- |
+| **crypto-funding-rates-archive** | Open Dataset | `Planned (OSS)` | Historical & daily perpetual futures funding rates archive in clean JSON/CSV formats. |
+| **defi-tvl-growth-archive** | Open Dataset | `Planned (OSS)` | Automated DeFi protocol TVL & growth tracking dataset. |
+| **live-proxy-rpc-checker** | Web3 / Infra | `Planned (OSS)` | Automated health, latency, and uptime checker for public proxies and Web3 RPC endpoints. |
+| **BArchGhostFile** | Desktop Security | `In Progress (OSS)` | File and folder hiding & encryption utility built with a clean desktop interface. |
+| **UnitConverter** | Utility | `In Progress (OSS)` | Fast, clean unit conversion tool planned for open-source release. |
+| **[Lord Plunder](https://github.com/bolgac/Lord-Plunder)** | Game Mod (`C#`) | `In Development` | *Mount & Blade II: Bannerlord* gameplay & kingdom overhaul mod (source release planned upon completion). |
+| **BarchPix** | Desktop App | `Closed Source` | Proprietary desktop imaging/graphics utility under the ByteArch brand. |
+
+---
+
+### 🧰 Tech Stack
+
+- **Languages:** Python, C#, SQL
+- **Data & Scraping:** `urllib`, `requests`, `Playwright`, `BeautifulSoup`, `pandas`, `ccxt`, `WebSockets`
+- **Backend & Storage:** PostgreSQL, MySQL, SQLite3, Flask
+- **Desktop & Game Dev:** PySide6 (Qt), Unity, Bannerlord SDK / Harmony
+
+---
+
+### 💖 Support & Sponsorship
+
+If any of my datasets, Python packages, or tools save you time in your workflow, consider supporting ongoing server uptime and open-source development:
+
+- ⭐ **[GitHub Sponsors](https://github.com/sponsors/bolgac)** — Monthly or one-time sponsorship
+- ☕ **Buy Me a Coffee** — [buymeacoffee.com/bolgac](https://buymeacoffee.com/bolgac)
+
+<p align="center">
+  <sub>Built by <strong>ByteArch</strong> · bolgac</sub>
+</p>
