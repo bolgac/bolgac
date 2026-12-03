@@ -66,7 +66,7 @@ I build **self-contained, low-dependency tools** and **automated open-source dat
 If any of my datasets, Python packages, or tools save you time in your workflow, consider supporting ongoing server uptime and open-source development:
 
 - ⭐ **[GitHub Sponsors](https://github.com/sponsors/bolgac)** — Monthly or one-time sponsorship
-- ☕ **Buy Me a Coffee** — [buymeacoffee.com/bolgac](https://buymeacoffee.com/bolgac)
+- ☕ [**Buy Me a Coffee**](https://buymeacoffee.com/bolgac)
 
 <p align="center">
   <sub>Built by <strong>ByteArch</strong> · bolgac</sub>
