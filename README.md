@@ -17,7 +17,7 @@
 
 ---
 
-### 🚀 About Me
+### About Me
 
 I build **self-contained, low-dependency tools** and **automated open-source data archives** using Python and C#. My focus is on turning noisy, fragmented web and API sources into clean, reliable datasets and practical utilities for developers.
 
@@ -39,7 +39,7 @@ I build **self-contained, low-dependency tools** and **automated open-source dat
 
 ---
 
-### 🛠️ Upcoming Open-Source & In-Development Projects
+### Upcoming Open-Source & In-Development Projects
 
 | Project | Category | Status | Description |
 | :--- | :--- | :--- | :--- |
@@ -52,7 +52,7 @@ I build **self-contained, low-dependency tools** and **automated open-source dat
 
 ---
 
-### 🧰 Tech Stack
+### Tech Stack
 
 - **Languages:** Python, C#, SQL
 - **Data & Scraping:** `urllib`, `requests`, `Playwright`, `BeautifulSoup`, `pandas`, `ccxt`, `WebSockets`
@@ -61,7 +61,7 @@ I build **self-contained, low-dependency tools** and **automated open-source dat
 
 ---
 
-### 💖 Support & Sponsorship
+### Support & Sponsorship
 
 If any of my datasets, Python packages, or tools save you time in your workflow, consider supporting ongoing server uptime and open-source development:
 
