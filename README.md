@@ -33,6 +33,7 @@ I build **self-contained, low-dependency tools** and **automated open-source dat
 | Project | Stack | Description | Links |
 | :--- | :--- | :--- | :--- |
 | **[ai-llm-pricing-tracker](https://github.com/bolgac/ai-llm-pricing-tracker)** | `Python` `JSON/CSV` | Daily automated LLM API pricing dataset (OpenAI, Anthropic, Google, Mistral, DeepSeek, xAI) with a zero-dependency live scraper. | [Repo](https://github.com/bolgac/ai-llm-pricing-tracker) |
+| **[crypto-funding-rates-archive](https://github.com/bolgac/crypto-funding-rates-archive)** | `Python` `JSON/CSV` | 4-hourly automated funding rates, open interest, 24h volume, and sentiment dataset (BTC, ETH, SOL, XRP, BNB, DOGE, SUI, AVAX, LINK, USDT, USDC) updated in parallel from Binance and Bybit in JSON/CSV with a zero-dependency CLI. | [Repo](https://github.com/bolgac/crypto-funding-rates-archive) |
 | **[UAForge](https://pypi.org/project/UAForge/)** | `Python` `PyPI` | Lightweight, realistic User-Agent generator and browser header utility for Python scrapers and HTTP clients. | [PyPI](https://pypi.org/project/UAForge/) |
 | **[arbitrage-alert-bot](https://github.com/bolgac/arbitrage-alert-bot)** | `Python` | Real-time cryptocurrency price spread and arbitrage monitoring alert tool. | [Repo](https://github.com/bolgac/arbitrage-alert-bot) |
 
@@ -42,7 +43,6 @@ I build **self-contained, low-dependency tools** and **automated open-source dat
 
 | Project | Category | Status | Description |
 | :--- | :--- | :--- | :--- |
-| **crypto-funding-rates-archive** | Open Dataset | `Planned (OSS)` | Historical & daily perpetual futures funding rates archive in clean JSON/CSV formats. |
 | **defi-tvl-growth-archive** | Open Dataset | `Planned (OSS)` | Automated DeFi protocol TVL & growth tracking dataset. |
 | **live-proxy-rpc-checker** | Web3 / Infra | `Planned (OSS)` | Automated health, latency, and uptime checker for public proxies and Web3 RPC endpoints. |
 | **BArchGhostFile** | Desktop Security | `In Progress (OSS)` | File and folder hiding & encryption utility built with a clean desktop interface. |
