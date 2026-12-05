@@ -28,7 +28,7 @@ I build **self-contained, low-dependency tools** and **automated open-source dat
 
 ---
 
-### 📦 Open-Source Projects (Live)
+### Open-Source Projects (Live)
 
 | Project | Stack | Description | Links |
 | :--- | :--- | :--- | :--- |
