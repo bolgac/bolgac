@@ -30,13 +30,12 @@ I build **self-contained, low-dependency tools** and **automated open-source dat
 
 ### Open-Source Projects (Live)
 
-| Project | Stack | Description | Links |
-| :--- | :--- | :--- | :--- |
-| **[ai-llm-pricing-tracker](https://github.com/bolgac/ai-llm-pricing-tracker)** | `Python` `JSON/CSV` | Daily automated LLM API pricing dataset (OpenAI, Anthropic, Google, Mistral, DeepSeek, xAI) with a zero-dependency live scraper. | [Repo](https://github.com/bolgac/ai-llm-pricing-tracker) |
-| **[crypto-funding-rates-archive](https://github.com/bolgac/crypto-funding-rates-archive)** | `Python` `JSON/CSV` | Hourly & daily (1h/1d) crypto funding rates, open interest, mark price, 24h volume, Fear & Greed & BTC dominance archive across 13 assets from Binance & Bybit in parallel. JSON / min-JSON / CSV + zero-dependency Python CLI. | [Repo](https://github.com/bolgac/crypto-funding-rates-archive) |
-| **[UAForge](https://pypi.org/project/UAForge/)** | `Python` `PyPI` | Lightweight, realistic User-Agent generator and browser header utility for Python scrapers and HTTP clients. | [PyPI](https://pypi.org/project/UAForge/) |
-| **[arbitrage-alert-bot](https://github.com/bolgac/arbitrage-alert-bot)** | `Python` | Real-time cryptocurrency price spread and arbitrage monitoring alert tool. | [Repo](https://github.com/bolgac/arbitrage-alert-bot) |
-
+| Project | Version | Stack | Description | Links |
+| :--- | :--- | :--- | :--- | :--- |
+| **[ai-llm-pricing-tracker](https://github.com/bolgac/ai-llm-pricing-tracker)** | `v0.1.0` | `Python` `JSON/CSV` | Daily automated LLM API pricing dataset (OpenAI, Anthropic, Google, Mistral, DeepSeek, xAI) with a zero-dependency live scraper. | [Repo](https://github.com/bolgac/ai-llm-pricing-tracker) |
+| **[crypto-funding-rates-archive](https://github.com/bolgac/crypto-funding-rates-archive)** | `v1.2.1` | `Python` `JSON/CSV` | Hourly & daily (1h/1d) crypto funding rates, open interest, mark price, 24h volume, Fear & Greed & BTC dominance archive across 13 assets from Binance & Bybit in parallel. JSON / min-JSON / CSV + zero-dependency Python CLI. | [Repo](https://github.com/bolgac/crypto-funding-rates-archive) |
+| **[UAForge](https://pypi.org/project/UAForge/)** | `v1.1.2` | `Python` `PyPI` | Lightweight, realistic User-Agent generator and browser header utility for Python scrapers and HTTP clients. | [PyPI](https://pypi.org/project/UAForge/) |
+| **[arbitrage-alert-bot](https://github.com/bolgac/arbitrage-alert-bot)** | `v1.2.0` | `Python` | Real-time cryptocurrency price spread and arbitrage monitoring alert tool. | [Repo](https://github.com/bolgac/arbitrage-alert-bot) |
 ---
 
 ### Upcoming Open-Source & In-Development Projects
