@@ -43,7 +43,6 @@ I build **self-contained, low-dependency tools** and **automated open-source dat
 
 | Project | Category | Status | Description |
 | :--- | :--- | :--- | :--- |
-| **defi-tvl-growth-archive** | Open Dataset | `Planned (OSS)` | Automated DeFi protocol TVL & growth tracking dataset. |
 | **live-proxy-rpc-checker** | Web3 / Infra | `Planned (OSS)` | Automated health, latency, and uptime checker for public proxies and Web3 RPC endpoints. |
 | **BArchGhostFile** | Desktop Security | `In Progress (OSS)` | File and folder hiding & encryption utility built with a clean desktop interface. |
 | **UnitConverter** | Utility | `In Progress (OSS)` | Fast, clean unit conversion tool planned for open-source release. |
