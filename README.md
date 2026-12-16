@@ -33,6 +33,7 @@ I build **self-contained, low-dependency tools** and **automated open-source dat
 | Project | Version | Stack | Description | Links |
 | :--- | :--- | :--- | :--- | :--- |
 | **[ai-llm-pricing-tracker](https://github.com/bolgac/ai-llm-pricing-tracker)** | `v0.1.5` | `Python` `JSON/CSV` | Automated LLM API pricing dataset (OpenAI, Anthropic, Google, Mistral, DeepSeek, xAI) with diff tracking and a zero-dependency CLI. | [Repo](https://github.com/bolgac/ai-llm-pricing-tracker) |
+| **[ai-provider-status-latency](https://github.com/bolgac/ai-provider-status-latency)** | `v1.0.0` | `Python` `JSON/CSV` | Hourly normalized status, active incidents, and measured API latency for 8 AI/LLM providers (OpenAI, Anthropic, Google Gemini, xAI, Mistral, DeepSeek, Groq, OpenRouter). JSON / min-JSON / CSV + zero-dependency Python CLI. | [Repo](https://github.com/bolgac/ai-provider-status-latency) |
 | **[crypto-funding-rates-archive](https://github.com/bolgac/crypto-funding-rates-archive)** | `v1.2.1` | `Python` `JSON/CSV` | Hourly & daily (1h/1d) crypto funding rates, open interest, mark price, 24h volume, Fear & Greed & BTC dominance archive across 13 assets from Binance & Bybit in parallel. JSON / min-JSON / CSV + zero-dependency Python CLI. | [Repo](https://github.com/bolgac/crypto-funding-rates-archive) |
 | **[defi-tvl-growth-archive](https://github.com/bolgac/defi-tvl-growth-archive)** | `v1.0.0` | `Python` `JSON/CSV` | Automated DeFi TVL & Protocol Growth Archive. Deterministic JSON/CSV datasets for 12 major chains and top 100 protocols. Includes a zero-dependency Python CLI powered by DefiLlama. | [Repo](https://github.com/bolgac/defi-tvl-growth-archive) |
 | **[UAForge](https://pypi.org/project/UAForge/)** | `v1.1.2` | `Python` `PyPI` | Lightweight, realistic User-Agent generator and browser header utility for Python scrapers and HTTP clients. | [PyPI](https://pypi.org/project/UAForge/) |
@@ -44,7 +45,6 @@ I build **self-contained, low-dependency tools** and **automated open-source dat
 
 | Project | Category | Status | Description |
 | :--- | :--- | :--- | :--- |
-| **ai-provider-status-latency** | AI Infra | `Planned (OSS)` | Hourly status, outage, and latency tracking across major LLM and AI API providers in JSON/CSV formats. |
 | **cloud-status-outage-tracker** | Cloud / DevOps | `Planned (OSS)` | Hourly status and incident archive for cloud and developer infrastructure providers with change-only updates. |
 | **BArchGhostFile** | Desktop Security | `In Progress (OSS)` | File and folder hiding & encryption utility built with a clean desktop interface. |
 | **UnitConverter** | Utility | `In Progress (OSS)` | Fast, clean unit conversion tool planned for open-source release. |
